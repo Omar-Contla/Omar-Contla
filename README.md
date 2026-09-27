@@ -52,24 +52,6 @@ Actualmente estoy trabajando principalmente con **Android, Kotlin, Java, Python,
 
 ---
 
-## 📂 Proyectos destacados
-
-### 📱 Android
-
-Repositorio donde almaceno mis prácticas y proyectos de desarrollo de aplicaciones móviles utilizando **Kotlin y Android Studio**.
-
-🔗 [Ver proyecto](https://github.com/Omar-Contla/Android)
-
----
-
-### 🐍 Prácticas de programación
-
-Repositorio con ejercicios, algoritmos y prácticas de estructuras de datos desarrolladas principalmente en **Python**.
-
-🔗 [Ver proyecto](https://github.com/Omar-Contla/mis-practicas)
-
----
-
 ## 🤝 Contacto
 
 📌 GitHub: [github.com/Omar-Contla](https://github.com/Omar-Contla)
